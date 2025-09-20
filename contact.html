@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Form</title>
+    <link rel="icon" href="imgs/customer-service.png" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body class="contact-body">
+    <nav class="navbar navbar-expand-md navbar-light bg-light my-nav py-5">
+      <div
+        class="container d-flex justify-content-between align-items-center m-0"
+      >
+        <div class="logo d-flex">
+          <img src="imgs/logo@2x.png" alt="logo of the weather website" />
+
+          <div class="logo-caption ps-3">
+            <a class="navbar-brand fw-bold" href="#">Company name</a>
+            <a class="text-decoration-none d-block small-text" href="#"
+              >talligne goes here
+            </a>
+          </div>
+        </div>
+        <button
+          class="navbar-toggler d-lg-none bg-info"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapsibleNavId"
+          aria-controls="collapsibleNavId"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="collapsibleNavId">
+          <ul
+            class="navbar-nav ms-auto mt-2 mt-lg-0 my-ul d-flex align-items-center justify-content-center"
+          >
+            <li class="nav-item">
+              <a class="nav-link rest-items rounded-5"  href="index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link rest-items rounded-5" href="#">News</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link rest-items rounded-5" href="#">Live cameras</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link rest-items rounded-5" href="#">Photos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active rounded-5" href="contact.html"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <div class="main-bar">
+        <nav
+          class="container py-2 px-5 rounded-5 mx-auto mt-4"
+          aria-label="breadcrumb"
+        >
+          <ol class="breadcrumb mt-3" id="myBreadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active text-white" aria-current="page">
+              Contact
+            </li>
+          </ol>
+        </nav>
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6 py-5">
+            <div class="space rounded-top-4"></div>
+            <div class="caption rounded-bottom-4 p-4">
+              <p class="text-white">
+                <i class="fa-solid fa-location-dot text-info"></i> Company Name
+                INC. 2803 Avenue Street, Los Angeles
+              </p>
+              <a href="#" class="text-decoration-none text-white pe-5"
+                ><i class="fa-solid fa-phone text-info"></i> +1 800 314 235</a
+              >
+              <a href="#" class="text-decoration-none text-white"
+                ><i class="fa-regular fa-envelope text-info"></i>
+                contact@companyname.com</a
+              >
+            </div>
+          </div>
+          <div class="col-lg-6 py-5">
+            <div class="title text-white">
+              <h2>Contact us</h2>
+              <p class="text-white-50">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Commodi consectetur inventore ducimus, facilis, numquam id
+                soluta omnis eius recusandae nesciunt vero repellat harum cum.
+                Nisi facilis odit hic, ipsum sed!
+              </p>
+            </div>
+            <form class="form-item row g-3">
+              <div class="col-md-6">
+                <input
+                  type="text"
+                  class="form-control rounded-5"
+                  id="inputEmail4"
+                  placeholder="Your name..."
+                />
+              </div>
+              <div class="col-md-6">
+                <input
+                  type="email"
+                  class="form-control rounded-5"
+                  id="inputPassword4"
+                  placeholder="Email address..."
+                />
+              </div>
+              <div class="col-md-6">
+                <input
+                  type="text"
+                  class="form-control rounded-5"
+                  id="inputPassword4"
+                  placeholder="Company name..."
+                />
+              </div>
+              <div class="col-md-6">
+                <input
+                  type="text"
+                  class="form-control rounded-5"
+                  id="inputPassword4"
+                  placeholder="Website..."
+                />
+              </div>
+              <div class="col-md-12">
+                <textarea
+                  class="form-control rounded-5 px-4 py-3"
+                  rows="5"
+                  placeholder="Message"
+                ></textarea>
+              </div>
+              <div class="col-12 d-flex justify-content-end">
+                <button type="submit" class="btn btn-info text-white rounded-5 px-3">Submit</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+        <footer class="footer py-5">
+      <div class="container">
+        <div class="top-part">
+          <div class="row">
+            <div class="col-lg-6">
+              <div class="input-group mb-3">
+          <input
+            type="email"
+            class="form-control rounded-5 rounded-end-0 py-2 px-4"
+            placeholder="
+Enter your email to subscribe...
+"
+            aria-label="Recipient’s username"
+            aria-describedby="button-addon2"
+          />
+          <button
+            class="btn btn-outline-secondary rounded-end-5 py-2 px-4 bg-info text-white"
+            type="button"
+            id="button-addon2"
+          >
+            Subscribe
+          </button>
+        </div>
+        
+            </div>
+            <div class="col-lg-6 d-flex justify-content-center align-items-center">
+              <div class="icons text-info text-decoration-none">
+          <span><a href="#" class="text-info"><i class="fa-brands fa-facebook-f"></i></a></span>
+          <span><a href="#" class="text-info"><i class="fa-brands fa-x-twitter"></i></a></span>
+          <span><a href="#" class="text-info"><i class="fa-brands fa-google-plus-g"></i></a></span>
+          <span><a href="#" class="text-info"><i class="fa-brands fa-pinterest-p"></i></a></span>
+        </div>
+            </div>
+          </div>
+        </div>
+        <div class="para text-center pt-4 text-secondary">
+          <p>Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>

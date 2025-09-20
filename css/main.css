@@ -1,0 +1,185 @@
+
+body {
+    font-family: sans-serif, monospace;
+}
+
+/***** start styling nav bar *****/
+
+.my-nav {
+    background-color: #1E202B !important;
+}
+
+.my-nav .container .logo img {
+    width: 4rem;
+    height: 2.375rem;
+    margin-top: .625rem;
+}
+
+.my-nav .container .logo .logo-caption .small-text {
+    font-size: .625rem;
+    font-weight: 300;
+}
+
+.my-nav .container .my-ul li a {
+    padding: 5px 25px;
+    font-size: 14px;
+    border: .125rem solid transparent;
+    transition: 0.3s ease;
+}
+
+.my-nav .container .my-ul li a,
+.my-nav .container .logo .logo-caption a {
+    color: white;
+}
+
+.my-nav .container .my-ul li .rest-items:hover {
+    border: .125rem solid #009AD8;
+    color: #009AD8;
+}
+
+.my-nav .container .my-ul li .active {
+    border: .125rem solid #009AD8;
+    color: #009AD8;
+}
+
+/***** End styling nav bar *****/
+
+/***** start styling main section *****/
+.main-section {
+    background-image: url(../imgs/banner.png);
+    background-position: center;
+    background-size: cover;
+    min-height: 21.875rem;
+}
+
+.main-section .container .input-group input {
+    background-color: #1e202b;
+    border: none !important;
+    box-shadow: none;
+    color: white;
+}
+
+.main-section .container .input-group input::placeholder {
+    color: #757575;
+}
+
+/***** End styling main section *****/
+
+
+/***** start weather table styling *****/
+.weatherTable {
+    color: #BFC1C8;
+    background-color: #1E202B;
+}
+
+.weatherTable .container .row .item {
+    background-color: #323544;
+    transform: translateY(-9.375rem);
+}
+
+.weatherTable .container .row .item:first-child {
+    border-top-left-radius: .9375rem;
+    border-bottom-left-radius: .9375rem;
+}
+
+.weatherTable .container .row .item:last-child {
+    border-top-right-radius: .9375rem;
+    border-bottom-right-radius: .9375rem;
+}
+
+.weatherTable .container .row .item:nth-child(2) {
+    background-image: linear-gradient(90deg, rgba(0, 0, 0, 0.2) 100%, rgba(0, 0, 0, 0.2) 100%);
+}
+
+.weatherTable .container .row .item .card-header {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.1);
+    padding-top: .3125rem;
+    padding-bottom: .3125rem;
+}
+
+.weatherTable .container .row .item .card-body,
+.weatherTable .container .row .item .card-footer {
+    padding: .625rem;
+}
+
+.weatherTable .container .row .item .card-body .max-temp {
+    font-size: 1.125rem;
+    font-weight: 700;
+}
+
+.weatherTable .container .row .item .card-footer {
+    font-size: .875rem;
+}
+
+.weatherTable .container .row .item .card-footer span {
+    padding-left: .625rem;
+}
+
+.weatherTable .container .row .item .card-body .city {
+    font-size: 1.125rem;
+}
+
+.weatherTable .container .row .item .card-body h1 {
+    font-size: clamp(2.8125rem, 5vw, 5.625rem);
+}
+
+/***** End weather table styling *****/
+
+
+/***** footer *****/
+
+
+.footer {
+    background-color: #262936;
+}
+
+.footer .container .input-group{
+    width: 100%;
+}
+
+.footer .container .input-group input {
+    background-color: #1e202b;
+    border: none !important;
+    box-shadow: none;
+    color: white;
+}
+
+.footer .container .input-group input::placeholder {
+    color: #757575;
+}
+.footer .container .top-part .icons span{
+    background-color: #1E202B;
+    padding: .625rem;
+    border-radius: 50%;
+    transition: 0.3s ease ;
+}
+.footer .container .top-part .icons span:hover{
+    background-color: #009AD8;
+}
+.footer .container .top-part .icons span:hover a{
+    color: white !important;
+}
+
+/***** End footer *****/
+
+
+
+/***** media query *****/
+
+@media (max-width:991.98px) {
+
+    .weatherTable .container .row .item:first-child {
+        border-top-left-radius: .9375rem;
+        border-top-right-radius: .9375rem;
+        border-bottom-left-radius: 0;
+    }
+
+    .weatherTable .container .row .item:last-child {
+        border-bottom-left-radius: .9375rem;
+        border-bottom-right-radius: .9375rem;
+        border-top-right-radius: 0;
+    }
+}
+
+/***** End media query *****/

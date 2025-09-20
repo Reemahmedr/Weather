@@ -1,0 +1,50 @@
+.contact-body {
+    background-color: #1E202B;
+}
+
+/***** main *****/
+.main-bar .container{
+    background-color: #262936;
+}
+.main-bar li a {
+    text-decoration: none;
+    color: white;
+}
+
+.breadcrumb-item+.breadcrumb-item::before {
+    content: "";
+    display: inline-block;
+    width: 1rem;
+    height: 1rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size:cover;
+    margin-right: 0.5rem;
+}
+.space{
+    height: 13.75rem;
+    width: 70%;
+    background-color: #262936;
+}
+.row .caption{
+    background-color: #262936;
+    width: 70%;
+    font-size: .875rem;
+}
+
+.row .form-item input,.row .form-item textarea{
+    background-color: transparent;
+    border-color: #393C48;
+    box-shadow: none;
+    color: white;
+    padding: .75rem;
+    border-width: .125rem;
+}
+.row .form-item input::placeholder ,.row .form-item textarea::placeholder{
+    color: #757575;
+}
+.row .form-item input:hover,.row .form-item textarea:hover{
+    border-color: #009AD8;
+}
+
+/***** End main *****/
